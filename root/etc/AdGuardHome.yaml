@@ -102,7 +102,7 @@ querylog:
   interval: 1d
   size_memory: 1000
   enabled: true
-  file_enabled: true
+  file_enabled: false
   ignored_enabled: false
 statistics:
   dir_path: ""
